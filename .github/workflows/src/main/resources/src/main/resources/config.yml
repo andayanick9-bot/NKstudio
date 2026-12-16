@@ -1,0 +1,28 @@
+max-bots: 20
+# True = idadagdag ang bilang ng bots sa player count sa server list (multiplayer screen)
+show-in-server-list: true
+pvp:
+  damage: 4.0
+  range: 20
+  attack-delay-ms: 600
+mining:
+  radius: 12
+  sell-every-blocks: 15
+# Presyo kada item kapag binenta ng bot
+prices:
+  COBBLESTONE: 1
+  COBBLED_DEEPSLATE: 1
+  COAL: 5
+  RAW_IRON: 10
+  RAW_COPPER: 4
+  RAW_GOLD: 20
+  IRON_INGOT: 12
+  DIAMOND: 100
+  EMERALD: 80
+  LAPIS_LAZULI: 8
+  REDSTONE: 4
+# Shop: halaga ng upgrade ng pickaxe (wood -> stone -> iron -> diamond)
+pickaxe-costs:
+  STONE_PICKAXE: 50
+  IRON_PICKAXE: 300
+  DIAMOND_PICKAXE: 1500
