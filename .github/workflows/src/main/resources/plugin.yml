@@ -1,0 +1,14 @@
+name: NKstudio
+version: 1.0.0
+main: com.nkstudio.NKstudio
+api-version: '1.20'
+depend: [Citizens]
+softdepend: [Vault]
+commands:
+  bot:
+    description: Manage smart bots
+    usage: /bot <spawn|spawnmany|remove|removeall|list|mode|info>
+    permission: nkstudio.admin
+permissions:
+  nkstudio.admin:
+    default: op
